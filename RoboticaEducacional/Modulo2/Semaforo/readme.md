@@ -1,1 +1,1 @@
-## Projeto semáforo
+## Projeto semáforo - Aula 02
