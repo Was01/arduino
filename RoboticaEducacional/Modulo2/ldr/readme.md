@@ -1,1 +1,1 @@
-# Sensor de luminosidade ldr
+# Sensor de luminosidade ldr-Aula 08.
