@@ -10,7 +10,7 @@ void loop() {
 
     digitalWrite(rele, HIGH);  // liga
   delay(10000);
-    digitalWrite(rele, LOW);  // liga
+    digitalWrite(rele, LOW);  // desliga
   delay(10000);
 
 }
